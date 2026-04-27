@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "adwaita-icon-theme-49.0.tar.xz",
+      "gost12": "12fb107a1117cab813bc3e698a02e77461f01321ac685cb1e93a214575f1210e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "adwaita-icon-theme-49.0.tar.xz",
+      "remote_url": "https://download.gnome.org/sources/adwaita-icon-theme/49/adwaita-icon-theme-49.0.tar.xz",
+      "sha256": "65166461d1b278aa942f59aa8d0fccf1108d71c65f372c6266e172449791755c",
+      "size": 4515480,
+      "token": "https://download.gnome.org/sources/adwaita-icon-theme/49/adwaita-icon-theme-49.0.tar.xz",
+      "wanted": "adwaita-icon-theme-49.0.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "adwaita-icon-theme",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "49.0-1",
+    "name": "adwaita-icon-theme",
+    "release": "1",
+    "version": "49.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "adwaita-icon-theme.spec",
+    "gost12": "82991101ea13802b886e2c1c334d6703291722d450df3ba07179ef99c48f680a",
+    "preprocessed_sha256": "d7b03b105d1c776f030a66575f5a63c0e6540fe45b6a665d1f4482e211872a65",
+    "sha256": "e75e09e04d8920a985f5691de8cd12404682507575296d71312a8f0e7e73ce15"
+  }
+}

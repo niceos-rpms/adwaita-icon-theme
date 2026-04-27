@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.gnome.org/GNOME/adwaita-icon-theme"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-only OR CC-BY-SA-3.0"
+          }
+        }
+      ],
+      "name": "adwaita-icon-theme",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "adwaita-icon-theme"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "49.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e75e09e04d8920a985f5691de8cd12404682507575296d71312a8f0e7e73ce15"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c3a90224bbdd06fa19de9b11a087c11d8dd03995e8171542db52610ae37355e6"
+        }
+      ],
+      "purl": "pkg:rpm/adwaita-icon-theme@49.0-1",
+      "type": "library",
+      "version": "49.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "65166461d1b278aa942f59aa8d0fccf1108d71c65f372c6266e172449791755c"
+        }
+      ],
+      "name": "adwaita-icon-theme-49.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.gnome.org/sources/adwaita-icon-theme/49/adwaita-icon-theme-49.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "adwaita-icon-theme-49.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.gnome.org/GNOME/adwaita-icon-theme"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-3.0-only OR CC-BY-SA-3.0"
+          }
+        }
+      ],
+      "name": "adwaita-icon-theme",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "adwaita-icon-theme"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "49.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e75e09e04d8920a985f5691de8cd12404682507575296d71312a8f0e7e73ce15"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c3a90224bbdd06fa19de9b11a087c11d8dd03995e8171542db52610ae37355e6"
+        }
+      ],
+      "purl": "pkg:rpm/adwaita-icon-theme@49.0-1",
+      "type": "library",
+      "version": "49.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
